@@ -1,5 +1,15 @@
 # Monitoramento de Rede e Gestão de Ativos em Ambientes Corporativos
 
+![GitHub repo size](https://img.shields.io/github/repo-size/FelipeAugust0/monitoramento-rede-gestao-ativos)
+![GitHub last commit](https://img.shields.io/github/last-commit/FelipeAugust0/monitoramento-rede-gestao-ativos)
+![GitHub license](https://img.shields.io/github/license/FelipeAugust0/monitoramento-rede-gestao-ativos)
+
+Projeto desenvolvido como parte de um desafio da **Digital Innovation One (DIO)** com foco no uso de **Inteligência Artificial e NotebookLM para organização de conhecimento técnico**.
+
+## Autor
+
+Felipe Augusto da Silva
+
 ## Contexto
 
 Este projeto foi desenvolvido como parte de um desafio da DIO (Digital Innovation One) com o objetivo de explorar o uso da Inteligência Artificial como ferramenta de aprendizagem ativa utilizando o NotebookLM.
