@@ -1,10 +1,12 @@
-# Monitoramento de Rede e Gestão de Ativos em Ambientes Corporativos
+# Guia de monitoramento de rede e inventário de ativos
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/FelipeAugust0/monitoramento-rede-gestao-ativos)
 ![GitHub last commit](https://img.shields.io/github/last-commit/FelipeAugust0/monitoramento-rede-gestao-ativos)
 ![GitHub license](https://img.shields.io/github/license/FelipeAugust0/monitoramento-rede-gestao-ativos)
 
 Projeto desenvolvido como parte de um desafio da **Digital Innovation One (DIO)** com foco no uso de **Inteligência Artificial e NotebookLM para organização de conhecimento técnico**.
+
+O repositório reúne fontes, conceitos e um miniguia para consulta. O roteiro prático proposto é cadastrar ativos fictícios no GLPI, monitorar um dispositivo de laboratório no Zabbix e registrar o alerta, o atendimento e a recuperação de uma indisponibilidade simulada.
 
 ## Autor
 
